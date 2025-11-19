@@ -1,0 +1,1 @@
+ls -p |ls -p | grep -v '/$' | grep -v '^\.' | xargs stat -f "%a %N" 2>/dev/null | sort -nr | awk '{print $2}' | paste -sd,
