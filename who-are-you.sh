@@ -1,4 +1,4 @@
 #!/bin/bash
 
 curl -s "https://learn.zone01.klsumu.ke/assets/superhero/all.json" | \
-jq -r '.[] | select(.id == 70) | "'\''" + .name + "'\''"'
+jq -r '.[] | select(.id == 70) | "\u0027\(.name)\u0027"'
