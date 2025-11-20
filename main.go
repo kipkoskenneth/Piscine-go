@@ -1,10 +1,17 @@
 package main
 
-import "github.com/01-edu/z01"
+import "fmt"
 
 func main() {
-	for c := 'a'; c <= 'z'; c++ {
-		z01.PrintRune(c)
-	}
-	z01.PrintRune('\n')
+    // Print lowercase alphabet
+    for r := 'a'; r <= 'z'; r++ {
+        fmt.Printf("%c", r)
+    }
+    
+    // Print uppercase alphabet  
+    for r := 'A'; r <= 'Z'; r++ {
+        fmt.Printf("%c", r)
+    }
+    
+    fmt.Println()
 }
