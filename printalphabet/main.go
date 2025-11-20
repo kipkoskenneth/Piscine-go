@@ -1,10 +1,10 @@
 package main
 
-import "github.com/01-edu/z01"
+import "fmt"
 
 func main() {
-	for c := 'a'; c <= 'z'; c++ {
-		z01.PrintRune(c)
-	}
-	z01.PrintRune('\n')
+    for char := 'a'; char <= 'z'; char++ {
+        fmt.Printf("%c", char)
+    }
+    fmt.Println() // Add the end of line character
 }
